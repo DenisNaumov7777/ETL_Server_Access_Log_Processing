@@ -1,0 +1,11 @@
+```gitignore
+__pycache__/
+*.log
+*.txt
+.env
+.airflowignore
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
