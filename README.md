@@ -105,13 +105,6 @@ Containing:
 
 ---
 
-## 📚 Course Reference
-
-IBM Data Engineering
-Apache Airflow – Build a DAG using Airflow (Practice Exercise)
-
----
-
 ## ✅ Status
 
 ✔ DAG imported successfully
